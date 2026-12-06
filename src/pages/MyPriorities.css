@@ -139,3 +139,45 @@
         width: 100%;
     }
 }
+
+/* Allow sliders and their containers to shrink */
+.priorities-page,
+.priorities-card {
+  box-sizing: border-box;
+}
+
+.priority-row,
+.priority-slider {
+  min-width: 0;
+}
+
+.priority-slider {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 12px;
+}
+
+.priority-slider input {
+  min-width: 0;
+  width: 100%;
+  margin: 0;
+}
+
+.priority-buttons {
+  flex-wrap: wrap;
+}
+
+.priority-buttons .save-priorities {
+  margin-top: 0;
+}
+
+@media (max-width: 480px) {
+  .priority-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .priority-buttons .save-priorities {
+    width: 100%;
+  }
+}
