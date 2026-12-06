@@ -16,6 +16,16 @@ React + Vite front end, tested with Vitest and React Testing Library.
 - `src/components/` – `NavBar`, `Hero`, `StepCard` (each with a `*.test.jsx`)
 - `src/pages/Dashboard.jsx` – dashboard page composing the components
 
+## Development Workflow
+
+The main branch is protected to maintain code quality and stability.
+- All changes must be developed in separate feature branches.
+- Changes must be submitted through pull requests.
+- At least two peer approvals are required before merging into main.
+- New commits dismiss previous approvals and require another review.
+- All review conversations must be resolved before merging.
+- Direct pushes, force pushes, and deletion of the main branch are prohibited.
+
 ## Database
 
 Neon schema changes are tracked in `db/migrations/`. The offers API in `api/`
