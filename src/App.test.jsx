@@ -71,6 +71,14 @@ describe('App', () => {
     ).toBeInTheDocument()
   })
 
+  it('shows My Priorities when loaded at /priorities', () => {
+    renderWithRouter(<App />, { route: '/priorities' })
+
+    expect(
+      screen.getByRole('heading', { level: 1, name: 'My Priorities' }),
+    ).toBeInTheDocument()
+  })
+
   it('shows the dashboard for an unknown route', () => {
     renderWithRouter(<App />, { route: '/nope' })
 
