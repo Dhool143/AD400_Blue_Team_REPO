@@ -27,10 +27,10 @@ const STEPS =[
 
 ]
 
-export default function Dashboard({ onAddOffer, onNavigate }) {
+export default function Dashboard({ onAddOffer }) {
   return (
     <>
-      <NavBar activePage="Dashboard" onNavigate={onNavigate} />
+      <NavBar />
       <main className="dashboard">
         <Hero onAddOffer={onAddOffer} />
         <section className="dashboard__steps" aria-labelledby="steps-title">
